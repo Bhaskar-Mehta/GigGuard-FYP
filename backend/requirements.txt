@@ -1,10 +1,12 @@
 fastapi
 uvicorn[standard]
-sqlalchemy
-psycopg2-binary
-pydantic
+sqlalchemy>=2.1         # 2.x API; 2.1 uses psycopg (v3) for postgresql:// URLs
+psycopg[binary]      # PostgreSQL driver (SQLAlchemy 2.1 default)
+pydantic>=2
+email-validator      # lets Pydantic check email addresses (EmailStr)
+python-dotenv        # loads settings from backend/.env
 python-jose[cryptography]
-passlib[bcrypt]
+passlib[bcrypt]>=1.9   # 1.7.4 crashes with bcrypt 4.1 and newer
 python-multipart
 pandas
 scikit-learn

@@ -6,6 +6,7 @@ venv/
 .env
 .pytest_cache/
 *.egg-info/
+*.db
 
 # Jupyter
 .ipynb_checkpoints/
